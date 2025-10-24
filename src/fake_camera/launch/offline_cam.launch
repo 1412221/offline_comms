@@ -1,0 +1,5 @@
+<launch>
+  <param name="fps" value="5"/>
+  <param name="png_dir" value="$(find fake_camera)/data/raw"/>
+  <node pkg="fake_camera" type="fake_camera_node.py" name="fake_camera_node" output="screen"/>
+</launch>

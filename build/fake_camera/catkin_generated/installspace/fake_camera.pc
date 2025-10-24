@@ -1,0 +1,8 @@
+prefix=/home/red/offline_comms/install
+
+Name: fake_camera
+Description: Description of fake_camera
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
