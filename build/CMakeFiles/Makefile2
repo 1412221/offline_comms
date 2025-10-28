@@ -54,12 +54,14 @@ CMAKE_BINARY_DIR = /home/red/offline_comms/build
 
 # The main recursive "all" target.
 all: gtest/all
+all: detect/all
 all: fake_camera/all
 
 .PHONY : all
 
 # The main recursive "preinstall" target.
 preinstall: gtest/preinstall
+preinstall: detect/preinstall
 preinstall: fake_camera/preinstall
 
 .PHONY : preinstall
@@ -71,9 +73,28 @@ clean: CMakeFiles/clean_test_results.dir/clean
 clean: CMakeFiles/tests.dir/clean
 clean: CMakeFiles/download_extra_data.dir/clean
 clean: gtest/clean
+clean: detect/clean
 clean: fake_camera/clean
 
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory detect
+
+# Recursive "all" directory target.
+detect/all:
+
+.PHONY : detect/all
+
+# Recursive "preinstall" directory target.
+detect/preinstall:
+
+.PHONY : detect/preinstall
+
+# Recursive "clean" directory target.
+detect/clean: detect/CMakeFiles/_catkin_empty_exported_target.dir/clean
+
+.PHONY : detect/clean
 
 #=============================================================================
 # Directory level rules for directory fake_camera
@@ -407,6 +428,33 @@ gtest: gtest/googletest/CMakeFiles/gtest.dir/rule
 gtest/googletest/CMakeFiles/gtest.dir/clean:
 	$(MAKE) -f gtest/googletest/CMakeFiles/gtest.dir/build.make gtest/googletest/CMakeFiles/gtest.dir/clean
 .PHONY : gtest/googletest/CMakeFiles/gtest.dir/clean
+
+#=============================================================================
+# Target rules for target detect/CMakeFiles/_catkin_empty_exported_target.dir
+
+# All Build rule for target.
+detect/CMakeFiles/_catkin_empty_exported_target.dir/all:
+	$(MAKE) -f detect/CMakeFiles/_catkin_empty_exported_target.dir/build.make detect/CMakeFiles/_catkin_empty_exported_target.dir/depend
+	$(MAKE) -f detect/CMakeFiles/_catkin_empty_exported_target.dir/build.make detect/CMakeFiles/_catkin_empty_exported_target.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/red/offline_comms/build/CMakeFiles --progress-num= "Built target _catkin_empty_exported_target"
+.PHONY : detect/CMakeFiles/_catkin_empty_exported_target.dir/all
+
+# Build rule for subdir invocation for target.
+detect/CMakeFiles/_catkin_empty_exported_target.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/red/offline_comms/build/CMakeFiles 0
+	$(MAKE) -f CMakeFiles/Makefile2 detect/CMakeFiles/_catkin_empty_exported_target.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/red/offline_comms/build/CMakeFiles 0
+.PHONY : detect/CMakeFiles/_catkin_empty_exported_target.dir/rule
+
+# Convenience name for target.
+_catkin_empty_exported_target: detect/CMakeFiles/_catkin_empty_exported_target.dir/rule
+
+.PHONY : _catkin_empty_exported_target
+
+# clean rule for target.
+detect/CMakeFiles/_catkin_empty_exported_target.dir/clean:
+	$(MAKE) -f detect/CMakeFiles/_catkin_empty_exported_target.dir/build.make detect/CMakeFiles/_catkin_empty_exported_target.dir/clean
+.PHONY : detect/CMakeFiles/_catkin_empty_exported_target.dir/clean
 
 #=============================================================================
 # Target rules for target fake_camera/CMakeFiles/std_msgs_generate_messages_cpp.dir

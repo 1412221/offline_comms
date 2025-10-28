@@ -35,6 +35,14 @@
 /home/red/offline_comms/build/gtest/googletest/CMakeFiles/test.dir
 /home/red/offline_comms/build/gtest/googletest/CMakeFiles/gtest_main.dir
 /home/red/offline_comms/build/gtest/googletest/CMakeFiles/gtest.dir
+/home/red/offline_comms/build/detect/CMakeFiles/install/strip.dir
+/home/red/offline_comms/build/detect/CMakeFiles/install/local.dir
+/home/red/offline_comms/build/detect/CMakeFiles/install.dir
+/home/red/offline_comms/build/detect/CMakeFiles/list_install_components.dir
+/home/red/offline_comms/build/detect/CMakeFiles/rebuild_cache.dir
+/home/red/offline_comms/build/detect/CMakeFiles/edit_cache.dir
+/home/red/offline_comms/build/detect/CMakeFiles/test.dir
+/home/red/offline_comms/build/detect/CMakeFiles/_catkin_empty_exported_target.dir
 /home/red/offline_comms/build/fake_camera/CMakeFiles/rebuild_cache.dir
 /home/red/offline_comms/build/fake_camera/CMakeFiles/edit_cache.dir
 /home/red/offline_comms/build/fake_camera/CMakeFiles/test.dir

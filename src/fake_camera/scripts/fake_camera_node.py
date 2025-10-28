@@ -10,10 +10,10 @@ png_dir = rospy.get_param('~png_dir', '/mnt/hgfs/raw_frames')
 rate = rospy.Rate(fps)
 bridge = CvBridge()
 
-files = sorted(glob.glob(os.path.join(png_dir, '*.jpg')))   # 你的图是 jpg
+files = sorted(glob.glob(os.path.join(png_dir, '*.png')))   # 你的图是 jpg
 if not files:
-    rospy.logerr("No JPG in %s", png_dir)
-    rospy.signal_shutdown("no jpg")
+    rospy.logerr("No png in %s", png_dir)
+    rospy.signal_shutdown("no png")
 idx = 0
 while not rospy.is_shutdown():
     img = cv2.imread(files[idx])
